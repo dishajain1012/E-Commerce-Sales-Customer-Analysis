@@ -1,0 +1,20 @@
+# ============================================================
+# E-Commerce Sales & Customer Analytics - Dependencies
+# ============================================================
+# Core data manipulation and numerical analysis
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Data visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# PostgreSQL database connectivity
+SQLAlchemy>=2.0.0
+psycopg2-binary>=2.9.9
+python-dotenv>=1.0.0
+
+# Jupyter Notebooks for interactive exploration and reporting
+jupyter>=1.0.0
+notebook>=7.0.0
+ipykernel>=6.25.0
